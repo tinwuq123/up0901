@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bookniga — небольшой книжный магазин. Выбирайте книги для отдыха, вдохновения и подарков.">
+    <title>Bookniga — книжный магазин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page" id="top">
+        <div class="sparkles" aria-hidden="true">
+            <span class="sparkle sparkle--1"></span>
+            <span class="sparkle sparkle--2"></span>
+            <span class="sparkle sparkle--3"></span>
+            <span class="sparkle sparkle--4"></span>
+            <span class="sparkle sparkle--5"></span>
+            <span class="sparkle sparkle--6"></span>
+            <span class="sparkle sparkle--7"></span>
+            <span class="sparkle sparkle--8"></span>
+            <span class="sparkle sparkle--9"></span>
+            <span class="sparkle sparkle--10"></span>
+            <span class="sparkle sparkle--11"></span>
+            <span class="sparkle sparkle--12"></span>
+        </div>
+
+        <header class="header">
+            <a class="brand" href="#top" aria-label="Bookniga — на главную">
+                <img src="images/logo.png" alt="Bookniga" width="180" height="54">
+            </a>
+
+            <nav class="nav" aria-label="Главная навигация">
+                <a class="nav-link nav-link--active" href="#top">главная</a>
+                <a class="nav-link" href="#catalog">каталог</a>
+                <a class="nav-link" href="#about">о нас</a>
+                <a class="nav-link" href="#footer">контакты</a>
+                <button class="nav-link order-link" id="orderOpen" type="button">
+                    мой заказ <span class="count" id="count" aria-live="polite"></span>
+                </button>
+                <button class="login" id="loginOpen" type="button">войти</button>
+            </nav>
+        </header>
+
+        <section class="hero" aria-label="Приветствие">
+            <div class="hero-banner-wrapper">
+                <div class="banner">
+                    <span>Книги, которые остаются с вами</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="mood-finder" aria-labelledby="moodTitle">
+            <div class="mood-copy">
+                <span class="mood-label">маленькая книжная пауза</span>
+                <h2 id="moodTitle">Что почитать сегодня?</h2>
+                <p>Выбери настроение — и мы подскажем книгу для уютного вечера.</p>
+            </div>
+            <div class="mood-options">
+                <button class="mood-button" type="button" data-book="Маленький принц">Хочу чего-то душевного</button>
+                <button class="mood-button" type="button" data-book="Гарри Поттер и философский камень">Хочу немного волшебства</button>
+                <button class="mood-button" type="button" data-book="Алиса в Стране чудес">Хочу приключений</button>
+            </div>
+            <p class="mood-result" id="moodResult" aria-live="polite">Нажми на настроение, чтобы получить рекомендацию.</p>
+            <a class="mood-result-link" id="moodLink" href="#catalog" hidden>Перейти к книге</a>
+        </section>
+
+        <section class="catalog-section" id="catalog" aria-labelledby="catalogTitle">
+            <div class="section-heading">
+                <img src="images/kniga.png" alt="" class="heading-icon">
+
+                <svg viewBox="0 0 400 70" class="curved-title" aria-labelledby="catalogTitle">
+                    <title id="catalogTitle">популярные книги</title>
+                    <path id="curve" d="M 10,40 Q 50,20 100,38 T 200,38 T 300,38 T 390,38" fill="transparent" />
+                    <text>
+                        <textPath href="#curve" startOffset="50%" text-anchor="middle">популярные книги</textPath>
+                    </text>
+                </svg>
+
+                <img src="images/kniga.png" alt="" class="heading-icon">
+            </div>
+
+            <div class="books">
+                <article class="book-card" id="book-little-prince" data-name="Маленький принц" data-category="soul">
+                    <span class="book-tag">душевная история</span>
+                    <div class="cover">
+                        <img src="images/book-1.jpg" alt="Обложка книги «Маленький принц»">
+                    </div>
+                    <h3 class="book-title">Маленький принц</h3>
+<p class="book-author">Антуан де Сент-Экзюпери</p>
+                    <p class="description">История о дружбе, любви и ответственности.</p>
+                    <p class="price">690 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Маленький принц» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-harry-potter" data-name="Гарри Поттер и философский камень" data-category="magic">
+                    <span class="book-tag">фэнтези</span>
+                    <div class="cover">
+                        <img src="images/book-2.jpg" alt="Обложка книги «Гарри Поттер и философский камень»">
+                    </div>
+                    <h3 class="book-title">Гарри Поттер и философский камень</h3>
+<p class="book-author">Джоан Роулинг</p>
+                    <p class="description">Первая история о волшебном мире и школе Хогвартс.</p>
+                    <p class="price">890 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Гарри Поттер и философский камень» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-sherlock" data-name="Приключения Шерлока Холмса" data-category="detective">
+    <span class="book-tag">детектив</span>
+    <div class="cover">
+        <img src="images/book-3.jpg" alt="Обложка книги «Приключения Шерлока Холмса»">
+    </div>
+    <h3 class="book-title">Приключения Шерлока Холмса</h3>
+    <p class="book-author">Артур Конан Дойл</p>
+    <p class="description">Захватывающие расследования знаменитого сыщика с Бейкер-стрит.</p>
+    <p class="price">720 ₽</p>
+    <button class="add" type="button" aria-label="Добавить книгу «Приключения Шерлока Холмса» в заказ">+</button>
+</article>
+            </div>
+        </section>
+
+        <section class="about" id="about" aria-label="О магазине">
+            <p>Bookniga — небольшой книжный магазин для тех, кто любит хорошие истории. У нас можно найти книги для отдыха, вдохновения и подарков. Выбирайте произведение по душе и открывайте для себя новые миры. Цены в каталоге указаны как пример и могут быть изменены.</p>
+        </section>
+
+        <section class="reviews" aria-labelledby="reviewsTitle">
+            <h2 id="reviewsTitle" class="reviews-title">
+                <span class="star-icon" aria-hidden="true"></span>
+                ОТЗЫВЫ
+                <span class="star-icon" aria-hidden="true"></span>
+            </h2>
+            <div class="review-row" id="reviewList">
+                <article class="review">
+                    <div class="review-top">
+                        <span class="review-name">Анна</span>
+                        <span class="review-rating" aria-label="Оценка: 5 из 5">★★★★★</span>
+                    </div>
+                    <p class="review-text">«Маленький принц» — очень добрая и трогательная книга. Хочется перечитывать.</p>
+                </article>
+                <article class="review">
+                    <div class="review-top">
+                        <span class="review-name">Мария</span>
+                        <span class="review-rating" aria-label="Оценка: 5 из 5">★★★★★</span>
+                    </div>
+                    <p class="review-text">Понравилось оформление и сама история. Отличный вариант для уютного вечера.</p>
+                </article>
+                <article class="review">
+                    <div class="review-top">
+                        <span class="review-name">Илья</span>
+                        <span class="review-rating" aria-label="Оценка: 4 из 5">★★★★☆</span>
+                    </div>
+                    <p class="review-text">Интересная подборка книг. Нашёл здесь историю, которую давно хотел прочитать.</p>
+                </article>
+            </div>
+            <button class="next" id="nextReview" type="button" aria-label="Следующий отзыв">›</button>
+        </section>
+
+        <footer class="footer" id="footer">
+            <a class="footer-brand" href="#top" aria-label="Bookniga — на главную">
+                <img src="./images/logo.png" alt="Bookniga" width="180" height="54">
+            </a>
+            <p>Контакты: bookniga@example.com · © 2026 Bookniga</p>
+        </footer>
+    </main>
+
+    <dialog class="dialog" id="loginDialog" aria-labelledby="loginTitle">
+        <button class="close" type="button" data-close aria-label="Закрыть">×</button>
+        <h2 id="loginTitle">Вход в аккаунт</h2>
+        <form id="loginForm">
+            <label class="visually-hidden" for="loginEmail">Электронная почта</label>
+            <input id="loginEmail" name="email" type="email" placeholder="Электронная почта" autocomplete="email" required>
+
+            <label class="visually-hidden" for="loginPassword">Пароль</label>
+            <input id="loginPassword" name="password" type="password" placeholder="Пароль" autocomplete="current-password" required>
+
+            <button class="dialog-action" type="submit">Войти</button>
+            <p class="form-message" id="loginMessage" role="status"></p>
+        </form>
+    </dialog>
+
+    <dialog class="dialog" id="orderDialog" aria-labelledby="orderTitle">
+        <button class="close" type="button" data-close aria-label="Закрыть">×</button>
+        <h2 id="orderTitle">Мой заказ</h2>
+        <ul class="order-items" id="orderItems">
+            <li>Корзина пока пуста</li>
+        </ul>
+        <button class="dialog-action" type="button" data-close>Закрыть</button>
+    </dialog>
+</body>
+</html>
