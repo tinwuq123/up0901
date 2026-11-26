@@ -6,7 +6,6 @@
 
 html {
     scroll-behavior: smooth;
-    /* отступ при переходе по якорям, чтобы шапка не перекрывала заголовки */
     scroll-padding-top: 70px;
 }
 
@@ -56,7 +55,6 @@ button {
     padding-top: 65px;
 }
 
-/* ===================== Звёздочки ===================== */
 .sparkles {
     position: fixed;
     inset: 0;
@@ -132,11 +130,6 @@ button {
     .sparkle { animation: none; opacity: 0.8; }
 }
 
-/* ===================== Шапка: sticky — прилипает к верху ===================== */
-/* Шапка: fixed — всегда прибита к верху и видна при прокрутке */
-/* Шапка: fixed, без transform и backdrop-filter — работает везде */
-
-
 .brand, .footer-brand {
     display: block;
     flex: 0 0 auto;
@@ -207,7 +200,6 @@ button {
     transform: translateY(-1px);
 }
 
-/* ===================== Hero ===================== */
 .hero {
     position: relative;
     display: flex;
@@ -233,7 +225,7 @@ button {
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 11px;
+    font-size: 13px;
     font-weight: 500;
     text-align: center;
     padding: 0 60px;
@@ -250,7 +242,6 @@ button {
     letter-spacing: 0.5px;
 }
 
-/* ===================== Каталог ===================== */
 .catalog-section {
     margin-top: 10px;
     max-width: 1000px;
@@ -363,7 +354,7 @@ button {
     position: absolute;
     right: 25px;
     bottom: 25px;
-    padding: 0;
+    padding: 10px;
     border: 0;
     background: transparent;
     color: #000;
@@ -376,7 +367,6 @@ button {
     color: #a66a08;
 }
 
-/* ===================== О нас ===================== */
 .about {
     position: relative;
     display: grid;
@@ -386,6 +376,7 @@ button {
     max-width: 1000px;
     margin: 0 auto;
     width: 100%;
+    padding:40px;
 }
 
 .about p {
@@ -394,7 +385,6 @@ button {
     text-align: center;
 }
 
-/* ===================== Отзывы ===================== */
 .reviews {
     position: relative;
     min-height: 215px;
@@ -483,14 +473,13 @@ button {
     line-height: 20px;
 }
 
-/* ===================== Футер ===================== */
 .footer {
     position: relative;
     flex: 0 0 72px;
     height: 72px;
     margin-top: auto;
     padding: 8px;
-    background: linear-gradient(180deg, rgb(166 166 166 / 80%), rgb(207 175 123 / 80%) 33%, #f9b84f);
+    background: linear-gradient(180deg, #a6a6a6cc, #cfaf7bcc 33%, #f9b84f);
     max-width: 1000px;
     width: 100%;
     margin-left: auto;
@@ -509,7 +498,6 @@ button {
     text-align: center;
 }
 
-/* ===================== Диалоги ===================== */
 .dialog {
     width: min(90%, 320px);
     padding: 22px;
@@ -575,7 +563,6 @@ button {
     clip-path: inset(50%);
 }
 
-/* ===================== Mood finder ===================== */
 .mood-finder {
     position: relative;
     display: grid;
@@ -683,7 +670,6 @@ button {
     text-underline-offset: 3px;
 }
 
-/* ===================== Каталог: инструменты ===================== */
 .catalog-tools {
     display: grid;
     justify-items: center;
@@ -757,7 +743,6 @@ button {
     transform: translateY(-3px);
 }
 
-/* ===================== Медиа-запросы ===================== */
 @media (max-width: 650px) {
     .mood-finder {
         grid-template-columns: 1fr;
@@ -813,9 +798,6 @@ button {
 
 
 
-
-/* Названия и авторы книг */
-
 .book-title {
     position: absolute;
     top: 145px;
@@ -852,7 +834,7 @@ button {
 }
 
 .price {
-    top: 258px;
+    top: 240px;
 }
 
 .review[hidden] {
@@ -865,7 +847,6 @@ button {
     flex: 0 0 82px;
     height: 82px;
     padding: 10px 12px;
-    border-top: 1px solid rgb(131 97 49 / 20%);
 }
 
 .footer-brand {
@@ -876,4 +857,377 @@ button {
     bottom: 10px;
     font-size: 10px;
     color: #493825;
+}
+
+
+
+.catalog-page .hero {
+    height: 155px;
+}
+
+.catalog-page .catalog-section {
+    margin-top: 0;
+    padding-bottom: 34px;
+}
+
+.catalog-page .section-heading {
+    margin-top: 8px;
+    margin-bottom: 5px;
+}
+
+.catalog-intro {
+    max-width: 560px;
+    margin: 0 auto 18px;
+    padding: 0 14px;
+    color: #675b4c;
+    font-size: 10px;
+    line-height: 1.8;
+    text-align: center;
+}
+
+.catalog-page .catalog-tools {
+    max-width: 760px;
+    margin-bottom: 22px;
+}
+
+.catalog-page .books {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 760px;
+    gap: 20px;
+}
+
+.catalog-page .book-card {
+    min-width: 0;
+    height: 300px;
+}
+
+.catalog-page .cover {
+    width: 68%;
+    height: 110px;
+}
+
+.catalog-page .empty-catalog {
+    max-width: 560px;
+    margin: 15px auto 30px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.catalog-page .empty-catalog[hidden] {
+    display: none;
+}
+
+.order-total {
+    margin: 12px 0 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+@media (max-width: 650px) {
+    .catalog-page .books {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 530px;
+        gap: 14px;
+    }
+}
+
+@media (max-width: 440px) {
+    .catalog-page .books {
+        grid-template-columns: 1fr;
+        max-width: 280px;
+        gap: 15px;
+        padding: 0;
+    }
+}
+
+
+
+
+
+.about-main {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 15px 25px 45px;
+}
+
+.about-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin: 20px 0 35px;
+}
+
+.about-heading h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 400;
+    font-style: italic;
+    text-align: center;
+}
+
+.about-heading .heading-icon {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.about-intro {
+    display: grid;
+    grid-template-columns: 1.5fr 0.8fr;
+    align-items: center;
+    gap: 35px;
+    padding: 25px 35px;
+    border: 1px solid #f0d7b2;
+    border-radius: 30px 12px 30px 12px;
+    background: linear-gradient(120deg, #fff8ed, #ffffff);
+}
+
+.about-intro-text {
+    max-width: 570px;
+}
+
+.about-label {
+    color: #a66a08;
+    font-size: 9px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-intro h2 {
+    margin: 10px 0 15px;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.about-intro p {
+    color: #675b4c;
+    font-size: 10px;
+    line-height: 2;
+    text-align: justify;
+}
+
+.about-decoration {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 180px;
+    border-radius: 50%;
+    background: #fff0d9;
+    transform: rotate(3deg);
+}
+
+.about-decoration img {
+    width: 136px;
+    height: 136px;
+    object-fit: contain;
+}
+
+.about-decoration span {
+    color: #805414;
+    font-size: 10px;
+    font-style: italic;
+}
+
+.about-selection {
+    margin-top: 45px;
+    text-align: center;
+}
+
+.about-selection h2,
+.about-mission h2,
+.about-bottom h2 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.about-subtitle {
+    margin: 9px 0 25px;
+    color: #786b5b;
+    font-size: 10px;
+}
+
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.about-card {
+    position: relative;
+    min-height: 155px;
+    padding: 25px 17px 20px;
+    border-radius: 18px 8px 18px 8px;
+    background: #fff5e7;
+    border: 1px solid #f1d9b8;
+    text-align: center;
+}
+
+.about-card:nth-child(2) {
+    transform: translateY(8px);
+    background: #fff9f0;
+}
+
+.about-card-number {
+    display: block;
+    margin-bottom: 8px;
+    color: #d5a45b;
+    font-size: 12px;
+}
+
+.about-card h3 {
+    margin: 0 0 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.about-card p {
+    margin: 0;
+    color: #675b4c;
+    font-size: 9px;
+    line-height: 1.8;
+}
+
+.about-mission {
+    max-width: 700px;
+    margin: 55px auto 35px;
+    padding: 25px 35px;
+    border-top: 1px solid #e9d5b8;
+    border-bottom: 1px solid #e9d5b8;
+    text-align: center;
+}
+
+.about-mission h2 {
+    margin: 9px 0 12px;
+}
+
+.about-mission p {
+    margin: 0;
+    color: #675b4c;
+    font-size: 10px;
+    line-height: 2;
+}
+
+.about-bottom {
+    margin: 35px auto 10px;
+    padding: 25px 15px;
+    border-radius: 20px;
+    background: #fff4e2;
+    text-align: center;
+}
+
+.about-bottom p {
+    margin: 10px 0 18px;
+    color: #675b4c;
+    font-size: 10px;
+}
+
+.about-catalog-link {
+    display: inline-block;
+    padding: 9px 22px;
+    border-radius: 20px;
+    background: #f9b84f;
+    color: #080808;
+    font-size: 10px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.about-catalog-link:hover {
+    background: #e9a637;
+}
+
+
+@media (max-width: 650px) {
+    .about-main {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    .about-intro {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 22px;
+    }
+
+    .about-decoration {
+        min-height: 145px;
+        max-width: 190px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .about-cards {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+        margin: 0 auto;
+        gap: 12px;
+    }
+
+    .about-card:nth-child(2) {
+        transform: none;
+    }
+
+    .about-heading h1 {
+        font-size: 17px;
+    }
+
+    .about-mission {
+        margin-top: 35px;
+        padding: 22px 15px;
+    }
+}
+
+@media (max-width: 440px) {
+    .about-heading {
+        gap: 5px;
+    }
+
+    .about-heading .heading-icon {
+        width: 23px;
+        height: 23px;
+    }
+
+    .about-intro h2 {
+        font-size: 16px;
+    }
+
+    .about-selection h2,
+    .about-mission h2,
+    .about-bottom h2 {
+        font-size: 14px;
+    }
+}
+
+.about-card {
+    background-color: transparent; 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-shadow: 0 1px 3px rgba(255, 255, 255, 0.9); 
+    overflow: hidden; 
+}
+
+.about-card:nth-child(1) {
+    background-image: 
+        linear-gradient(rgba(255, 245, 231, 0.85), rgba(255, 245, 231, 0.85)), 
+        url('images/fon1.jpeg');
+}
+
+.about-card:nth-child(2) {
+    background-image: 
+        linear-gradient(rgba(255, 249, 240, 0.85), rgba(255, 249, 240, 0.85)), 
+        url('images/fon2.webp');
+}
+
+.about-card:nth-child(3) {
+    background-image: 
+        linear-gradient(rgba(255, 245, 231, 0.85), rgba(255, 245, 231, 0.85)), 
+        url('images/fon3.webp');
 }

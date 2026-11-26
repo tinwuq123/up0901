@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Каталог книг Bookniga — выбирайте истории для отдыха, вдохновения и подарков.">
+    <title>каталог книг - Bookniga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page catalog-page" id="top">
+        <div class="sparkles" aria-hidden="true">
+            <span class="sparkle sparkle--1"></span>
+            <span class="sparkle sparkle--2"></span>
+            <span class="sparkle sparkle--3"></span>
+            <span class="sparkle sparkle--4"></span>
+            <span class="sparkle sparkle--5"></span>
+            <span class="sparkle sparkle--6"></span>
+            <span class="sparkle sparkle--7"></span>
+            <span class="sparkle sparkle--8"></span>
+            <span class="sparkle sparkle--9"></span>
+            <span class="sparkle sparkle--10"></span>
+            <span class="sparkle sparkle--11"></span>
+            <span class="sparkle sparkle--12"></span>
+        </div>
+
+        <header class="header">
+            <a class="brand" href="index.html#top" aria-label="Bookniga — на главную">
+                <img src="images/logo.png" alt="Bookniga" width="180" height="54">
+            </a>
+
+            <nav class="nav" aria-label="Главная навигация">
+                <a class="nav-link" href="index.html#top">главная</a>
+                <a class="nav-link nav-link--active" href="catalog.html" aria-current="page">каталог</a>
+                <a class="nav-link" href="about.html">о нас</a>
+                <a class="nav-link" href="index.html#footer">контакты</a>
+                <button class="nav-link order-link" id="orderOpen" type="button">
+                    мой заказ <span class="count" id="count" aria-live="polite"></span>
+                </button>
+                <button class="login" id="loginOpen" type="button">войти</button>
+            </nav>
+        </header>
+
+        <section class="catalog-section" id="catalog" aria-labelledby="catalogTitle">
+            <div class="section-heading">
+                <img src="images/kniga.png" alt="" class="heading-icon">
+                <svg viewBox="0 0 400 70" class="curved-title" aria-labelledby="catalogTitle">
+                    <title id="catalogTitle">каталог книг</title>
+                    <path id="curve" d="M 10,40 Q 50,20 100,38 T 200,38 T 300,38 T 390,38" fill="transparent" />
+                    <text>
+                        <textPath href="#curve" startOffset="50%" text-anchor="middle">каталог книг</textPath>
+                    </text>
+                </svg>
+                <img src="images/kniga.png" alt="" class="heading-icon">
+            </div>
+
+            <p class="catalog-intro">Здесь собраны истории для уютных вечеров, маленьких открытий и больших приключений. Выбери книгу по настроению.</p>
+
+            <div class="catalog-tools">
+                <label class="book-search">
+                    <span class="visually-hidden">Поиск книги</span>
+                    <input id="bookSearch" type="search" placeholder="найти книгу или автора..." autocomplete="off">
+                </label>
+
+                <div class="filter-list" role="group" aria-label="Фильтр по жанру">
+                    <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">все книги</button>
+                    <button class="filter-button" type="button" data-filter="soul" aria-pressed="false">душевные</button>
+                    <button class="filter-button" type="button" data-filter="magic" aria-pressed="false">фэнтези</button>
+                    <button class="filter-button" type="button" data-filter="detective" aria-pressed="false">детективы</button>
+                </div>
+
+                <p class="catalog-status" id="catalogStatus" aria-live="polite">Найдено книг: 12</p>
+            </div>
+
+            <div class="books catalog-books" id="bookList">
+                <article class="book-card" id="book-little-prince" data-name="Маленький принц" data-author="Антуан де Сент-Экзюпери" data-category="soul" data-price="690">
+                    <span class="book-tag">душевная история</span>
+                    <div class="cover">
+                        <img src="images/book-1.jpg" alt="Обложка книги «Маленький принц»">
+                    </div>
+                    <h3 class="book-title">Маленький принц</h3>
+                    <p class="book-author">Антуан де Сент-Экзюпери</p>
+                    <p class="description">История о дружбе, любви и ответственности.</p>
+                    <p class="price">690 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Маленький принц» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-harry-potter" data-name="Гарри Поттер и философский камень" data-author="Джоан Роулинг" data-category="magic" data-price="890">
+                    <span class="book-tag">фэнтези</span>
+                    <div class="cover">
+                        <img src="images/book-2.jpg" alt="Обложка книги «Гарри Поттер и философский камень»">
+                    </div>
+                    <h3 class="book-title">Гарри Поттер и философский камень</h3>
+                    <p class="book-author">Джоан Роулинг</p>
+                    <p class="description">Первая история о волшебном мире и школе Хогвартс.</p>
+                    <p class="price">890 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Гарри Поттер и философский камень» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-sherlock" data-name="Приключения Шерлока Холмса" data-author="Артур Конан Дойл" data-category="detective" data-price="720">
+                    <span class="book-tag">детектив</span>
+                    <div class="cover">
+                        <img src="images/book-3.jpg" alt="Обложка книги «Приключения Шерлока Холмса»">
+                    </div>
+                    <h3 class="book-title">Приключения Шерлока Холмса</h3>
+                    <p class="book-author">Артур Конан Дойл</p>
+                    <p class="description">Захватывающие расследования знаменитого сыщика с Бейкер-стрит.</p>
+                    <p class="price">720 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Приключения Шерлока Холмса» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-dune" data-name="Дюна" data-author="Фрэнк Герберт" data-category="magic" data-price="850">
+                    <span class="book-tag">фантастика</span>
+                    <div class="cover">
+                        <img src="images/book-4.jpg" alt="Обложка книги «Дюна»">
+                    </div>
+                    <h3 class="book-title">Дюна</h3>
+                    <p class="book-author">Фрэнк Герберт</p>
+                    <p class="description">Эпическая сага о пустынной планете и борьбе за власть.</p>
+                    <p class="price">850 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Дюна» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-master-margarita" data-name="Мастер и Маргарита" data-author="Михаил Булгаков" data-category="soul" data-price="790">
+                    <span class="book-tag">мистика</span>
+                    <div class="cover">
+                        <img src="images/book-5.jpg" alt="Обложка книги «Мастер и Маргарита»">
+                    </div>
+                    <h3 class="book-title">Мастер и Маргарита</h3>
+                    <p class="book-author">Михаил Булгаков</p>
+                    <p class="description">Мистический роман о любви, добре и зле в Москве 30-х.</p>
+                    <p class="price">790 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Мастер и Маргарита» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-jane-eyre" data-name="Джейн Эйр" data-author="Шарлотта Бронте" data-category="soul" data-price="650">
+                    <span class="book-tag">классика</span>
+                    <div class="cover">
+                        <img src="images/book-6.jpg" alt="Обложка книги «Джейн Эйр»">
+                    </div>
+                    <h3 class="book-title">Джейн Эйр</h3>
+                    <p class="book-author">Шарлотта Бронте</p>
+                    <p class="description">История сильной женщины, ищущей любовь и независимость.</p>
+                    <p class="price">650 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Джейн Эйр» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-pride-prejudice" data-name="Гордость и предубеждение" data-author="Джейн Остен" data-category="soul" data-price="680">
+                    <span class="book-tag">роман</span>
+                    <div class="cover">
+                        <img src="images/book-7.jpg" alt="Обложка книги «Гордость и предубеждение»">
+                    </div>
+                    <h3 class="book-title">Гордость и предубеждение</h3>
+                    <p class="book-author">Джейн Остен</p>
+                    <p class="description">Классическая история о любви, предрассудках и обществе.</p>
+                    <p class="price">680 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Гордость и предубеждение» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-1984" data-name="1984" data-author="Джордж Оруэлл" data-category="detective" data-price="710">
+                    <span class="book-tag">антиутопия</span>
+                    <div class="cover">
+                        <img src="images/book-8.jpg" alt="Обложка книги «1984»">
+                    </div>
+                    <h3 class="book-title">1984</h3>
+                    <p class="book-author">Джордж Оруэлл</p>
+                    <p class="description">Мрачный роман о тоталитарном будущем и свободе мысли.</p>
+                    <p class="price">710 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «1984» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-hobbit" data-name="Хоббит" data-author="Дж. Р. Р. Толкин" data-category="magic" data-price="750">
+                    <span class="book-tag">фэнтези</span>
+                    <div class="cover">
+                        <img src="images/book-9.jpg" alt="Обложка книги «Хоббит»">
+                    </div>
+                    <h3 class="book-title">Хоббит</h3>
+                    <p class="book-author">Дж. Р. Р. Толкин</p>
+                    <p class="description">Увлекательное путешествие Бильбо Бэггинса в Средиземье.</p>
+                    <p class="price">750 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Хоббит» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-crime-punishment" data-name="Преступление и наказание" data-author="Ф. М. Достоевский" data-category="detective" data-price="820">
+                    <span class="book-tag">психологический роман</span>
+                    <div class="cover">
+                        <img src="images/book-10.jpg" alt="Обложка книги «Преступление и наказание»">
+                    </div>
+                    <h3 class="book-title">Преступление и наказание</h3>
+                    <p class="book-author">Ф. М. Достоевский</p>
+                    <p class="description">История о моральных терзаниях и поиске искупления.</p>
+                    <p class="price">820 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Преступление и наказание» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-sea-wolf" data-name="Морской волк" data-author="Джек Лондон" data-category="detective" data-price="640">
+                    <span class="book-tag">приключения</span>
+                    <div class="cover">
+                        <img src="images/book-11.jpg" alt="Обложка книги «Морской волк»">
+                    </div>
+                    <h3 class="book-title">Морской волк</h3>
+                    <p class="book-author">Джек Лондон</p>
+                    <p class="description">Захватывающая история о выживании и человеческой жестокости.</p>
+                    <p class="price">640 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Морской волк» в заказ">+</button>
+                </article>
+
+                <article class="book-card" id="book-atomic-habits" data-name="Атомные привычки" data-author="Джеймс Клир" data-category="soul" data-price="900">
+                    <span class="book-tag">саморазвитие</span>
+                    <div class="cover">
+                        <img src="images/book-12.jpg" alt="Обложка книги «Атомные привычки»">
+                    </div>
+                    <h3 class="book-title">Атомные привычки</h3>
+                    <p class="book-author">Джеймс Клир</p>
+                    <p class="description">Практическое руководство по формированию полезных привычек.</p>
+                    <p class="price">900 ₽</p>
+                    <button class="add" type="button" aria-label="Добавить книгу «Атомные привычки» в заказ">+</button>
+                </article>
+            </div>
+
+            <p class="empty-catalog" id="emptyCatalog" hidden>По вашему запросу ничего не найдено. Попробуйте изменить поиск или выбрать другой жанр.</p>
+        </section>
+
+        <footer class="footer" id="footer">
+            <a class="footer-brand" href="index.html#top" aria-label="Bookniga — на главную">
+                <img src="images/logo.png" alt="Bookniga" width="180" height="54">
+            </a>
+            <p>Контакты: bookniga@example.com · © 2026 Bookniga</p>
+        </footer>
+    </main>
+
+    <dialog class="dialog" id="loginDialog" aria-labelledby="loginTitle">
+        <button class="close" type="button" data-close aria-label="Закрыть">×</button>
+        <h2 id="loginTitle">Вход в аккаунт</h2>
+        <form id="loginForm">
+            <label class="visually-hidden" for="loginEmail">Электронная почта</label>
+            <input id="loginEmail" name="email" type="email" placeholder="Электронная почта" autocomplete="email" required>
+            <label class="visually-hidden" for="loginPassword">Пароль</label>
+            <input id="loginPassword" name="password" type="password" placeholder="Пароль" autocomplete="current-password" required>
+            <button class="dialog-action" type="submit">Войти</button>
+            <p class="form-message" id="loginMessage" role="status"></p>
+        </form>
+    </dialog>
+
+    <dialog class="dialog" id="orderDialog" aria-labelledby="orderTitle">
+        <button class="close" type="button" data-close aria-label="Закрыть">×</button>
+        <h2 id="orderTitle">Мой заказ</h2>
+        <ul class="order-items" id="orderItems">
+            <li>Корзина пока пуста</li>
+        </ul>
+        <p class="order-total" id="orderTotal">Итого: 0 ₽</p>
+        <button class="dialog-action" type="button" data-close>Закрыть</button>
+    </dialog>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

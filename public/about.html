@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="О книжном магазине Bookniga. Узнайте больше о нашем магазине и любви к книгам.">
+    <title>о нас - Bookniga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="page about-page" id="top">
+
+        <div class="sparkles" aria-hidden="true">
+            <span class="sparkle sparkle--1"></span>
+            <span class="sparkle sparkle--2"></span>
+            <span class="sparkle sparkle--3"></span>
+            <span class="sparkle sparkle--4"></span>
+            <span class="sparkle sparkle--5"></span>
+            <span class="sparkle sparkle--6"></span>
+            <span class="sparkle sparkle--7"></span>
+            <span class="sparkle sparkle--8"></span>
+            <span class="sparkle sparkle--9"></span>
+            <span class="sparkle sparkle--10"></span>
+            <span class="sparkle sparkle--11"></span>
+            <span class="sparkle sparkle--12"></span>
+        </div>
+
+        <header class="header">
+            <a class="brand" href="index.html#top" aria-label="Bookniga — на главную">
+                <img src="images/logo.png" alt="Bookniga" width="180" height="54">
+            </a>
+
+            <nav class="nav" aria-label="Главная навигация">
+                <a class="nav-link" href="index.html#top">главная</a>
+                <a class="nav-link" href="catalog.html">каталог</a>
+                <a class="nav-link nav-link--active" href="about.html" aria-current="page">о нас</a>
+                <a class="nav-link" href="#footer">контакты</a>
+
+                <button class="nav-link order-link" id="orderOpen" type="button">
+                    мой заказ <span class="count" id="count" aria-live="polite"></span>
+                </button>
+
+                <button class="login" id="loginOpen" type="button">войти</button>
+            </nav>
+        </header>
+
+        <section class="about-main">
+
+            <div class="about-heading">
+                <h1>немного о Bookniga</h1>
+            </div>
+
+            <div class="about-intro">
+                <div class="about-intro-text">
+                    <span class="about-label">добро пожаловать в наш книжный мир</span>
+
+                    <h2>книги, которые остаются с вами</h2>
+
+                    <p>
+                        Bookniga - небольшой книжный магазин для тех,
+                        кто любит хорошие истории, ценит уютные вечера
+                        и всегда открыт новым впечатлениям.
+                    </p>
+
+                    <p>
+                        Мы верим, что у каждой книги есть свой читатель.
+                        Одни произведения помогают отвлечься от повседневности,
+                        другие вдохновляют, заставляют задуматься
+                        или переносят в совершенно новые миры.
+                    </p>
+                </div>
+
+                <div class="about-decoration">
+                    <img src="images/kniga2.png" alt="Книга">
+                    <span>найди свою историю</span>
+                </div>
+            </div>
+
+            <section class="about-selection">
+                <h2>что можно найти у нас?</h2>
+
+                <p class="about-subtitle">
+                    В Bookniga собраны книги для разных настроений и интересов.
+                </p>
+
+                <div class="about-cards">
+
+                    <article class="about-card">
+                        <span class="about-card-number">01</span>
+                        <h3>для души</h3>
+                        <p>
+                            Трогательные истории, классические произведения
+                            и книги о любви, дружбе и жизни.
+                        </p>
+                    </article>
+
+                    <article class="about-card">
+                        <span class="about-card-number">02</span>
+                        <h3>для приключений</h3>
+                        <p>
+                            Фэнтези, фантастика и увлекательные истории,
+                            которые позволяют окунуться в другие миры.
+                        </p>
+                    </article>
+
+                    <article class="about-card">
+                        <span class="about-card-number">03</span>
+                        <h3>для размышлений</h3>
+                        <p>
+                            Детективы, классика и полезные книги,
+                            которые помогают посмотреть на привычные вещи иначе.
+                        </p>
+                    </article>
+
+                </div>
+            </section>
+
+            <section class="about-mission">
+                <span class="about-label">наша маленькая философия</span>
+
+                <h2>мы выбираем книги сердцем</h2>
+
+                <p>
+                    Для нас книжный магазин - это не просто место,
+                    где можно купить книгу. Это возможность найти историю,
+                    которая подарит эмоции, вдохновение и приятные воспоминания.
+                    Надеемся, что Bookniga станет для тебя именно таким местом.
+                </p>
+            </section>
+
+            <section class="about-bottom">
+                <h2>готов найти свою следующую книгу?</h2>
+                <p>Загляни в наш каталог и выбери историю по душе.</p>
+
+                <a href="catalog.html" class="about-catalog-link">
+                    перейти в каталог
+                </a>
+            </section>
+
+        </section>
+
+        <footer class="footer" id="footer">
+            <a class="footer-brand" href="index.html#top" aria-label="Bookniga — на главную">
+                <img src="images/logo.png" alt="Bookniga" width="180" height="54">
+            </a>
+
+            <p>Контакты: bookniga@example.com · © 2026 Bookniga</p>
+        </footer>
+
+    </main>
+
+    <dialog class="dialog" id="loginDialog" aria-labelledby="loginTitle">
+        <button class="close" type="button" data-close aria-label="Закрыть">×</button>
+
+        <h2 id="loginTitle">Вход в аккаунт</h2>
+
+        <form id="loginForm">
+            <label class="visually-hidden" for="loginEmail">Электронная почта</label>
+            <input id="loginEmail" name="email" type="email"
+                   placeholder="Электронная почта" required>
+
+            <label class="visually-hidden" for="loginPassword">Пароль</label>
+            <input id="loginPassword" name="password" type="password"
+                   placeholder="Пароль" required>
+
+            <button class="dialog-action" type="submit">Войти</button>
+            <p class="form-message" id="loginMessage" role="status"></p>
+        </form>
+    </dialog>
+
+    <dialog class="dialog" id="orderDialog" aria-labelledby="orderTitle">
+        <button class="close" type="button" data-close aria-label="Закрыть">×</button>
+
+        <h2 id="orderTitle">Мой заказ</h2>
+
+        <ul class="order-items" id="orderItems">
+            <li>Корзина пока пуста</li>
+        </ul>
+
+        <p class="order-total" id="orderTotal">Итого: 0 ₽</p>
+
+        <button class="dialog-action" type="button" data-close>
+            Закрыть
+        </button>
+    </dialog>
+
+    <script src="script.js" defer></script>
+
+</body>
+</html>

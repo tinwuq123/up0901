@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Bookniga — небольшой книжный магазин. Выбирайте книги для отдыха, вдохновения и подарков.">
-    <title>Bookniga — книжный магазин</title>
+    <title>книжный магазин BOOkniga</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -31,8 +31,8 @@
 
             <nav class="nav" aria-label="Главная навигация">
                 <a class="nav-link nav-link--active" href="#top">главная</a>
-                <a class="nav-link" href="#catalog">каталог</a>
-                <a class="nav-link" href="#about">о нас</a>
+                <a class="nav-link" href="catalog.html">каталог</a>
+                <a class="nav-link" href="about.html">о нас</a>
                 <a class="nav-link" href="#footer">контакты</a>
                 <button class="nav-link order-link" id="orderOpen" type="button">
                     мой заказ <span class="count" id="count" aria-live="polite"></span>
@@ -44,7 +44,7 @@
         <section class="hero" aria-label="Приветствие">
             <div class="hero-banner-wrapper">
                 <div class="banner">
-                    <span>Книги, которые остаются с вами</span>
+                    <span>книги, которые остаются с вами</span>
                 </div>
             </div>
         </section>
@@ -52,16 +52,16 @@
         <section class="mood-finder" aria-labelledby="moodTitle">
             <div class="mood-copy">
                 <span class="mood-label">маленькая книжная пауза</span>
-                <h2 id="moodTitle">Что почитать сегодня?</h2>
-                <p>Выбери настроение — и мы подскажем книгу для уютного вечера.</p>
+                <h2 id="moodTitle">что почитать сегодня?</h2>
+                <p>выбери настроение - и мы подскажем книгу для уютного вечера.</p>
             </div>
             <div class="mood-options">
-                <button class="mood-button" type="button" data-book="Маленький принц">Хочу чего-то душевного</button>
-                <button class="mood-button" type="button" data-book="Гарри Поттер и философский камень">Хочу немного волшебства</button>
-                <button class="mood-button" type="button" data-book="Алиса в Стране чудес">Хочу приключений</button>
+                <button class="mood-button" type="button" data-book="Маленький принц">хочу чего-то душевного</button>
+                <button class="mood-button" type="button" data-book="Гарри Поттер и философский камень">хочу немного волшебства</button>
+                <button class="mood-button" type="button" data-book="Алиса в Стране чудес">хочу приключений</button>
             </div>
-            <p class="mood-result" id="moodResult" aria-live="polite">Нажми на настроение, чтобы получить рекомендацию.</p>
-            <a class="mood-result-link" id="moodLink" href="#catalog" hidden>Перейти к книге</a>
+            <p class="mood-result" id="moodResult" aria-live="polite">нажми на настроение, чтобы получить рекомендацию</p>
+            <a class="mood-result-link" id="moodLink" href="#catalog" hidden>перейти к книге</a>
         </section>
 
         <section class="catalog-section" id="catalog" aria-labelledby="catalogTitle">
@@ -119,7 +119,7 @@
         </section>
 
         <section class="about" id="about" aria-label="О магазине">
-            <p>Bookniga — небольшой книжный магазин для тех, кто любит хорошие истории. У нас можно найти книги для отдыха, вдохновения и подарков. Выбирайте произведение по душе и открывайте для себя новые миры. Цены в каталоге указаны как пример и могут быть изменены.</p>
+            <p>Bookniga - небольшой книжный магазин для тех, кто любит хорошие истории. У нас можно найти книги для отдыха, вдохновения и подарков. Выбирайте произведение по душе и открывайте для себя новые миры. Цены на сайте и в филлиалах могут различаться.</p>
         </section>
 
         <section class="reviews" aria-labelledby="reviewsTitle">
@@ -185,5 +185,7 @@
         </ul>
         <button class="dialog-action" type="button" data-close>Закрыть</button>
     </dialog>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
