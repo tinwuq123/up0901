@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контакты книжного магазина Bookniga. Свяжитесь с нами или оставьте сообщение.">
+    <title>контакты - Bookniga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page contacts-page" id="top">
+        <div class="sparkles" aria-hidden="true">
+            <span class="sparkle sparkle--1"></span>
+            <span class="sparkle sparkle--2"></span>
+            <span class="sparkle sparkle--3"></span>
+            <span class="sparkle sparkle--4"></span>
+            <span class="sparkle sparkle--5"></span>
+            <span class="sparkle sparkle--6"></span>
+            <span class="sparkle sparkle--7"></span>
+            <span class="sparkle sparkle--8"></span>
+            <span class="sparkle sparkle--9"></span>
+            <span class="sparkle sparkle--10"></span>
+            <span class="sparkle sparkle--11"></span>
+            <span class="sparkle sparkle--12"></span>
+        </div>
+
+        <header class="header">
+            <a class="brand" href="index.html#top" aria-label="Bookniga — на главную">
+                <img src="images/logo.png" alt="Bookniga" width="180" height="54">
+            </a>
+
+            <nav class="nav" aria-label="Главная навигация">
+                <a class="nav-link" href="index.html#top">главная</a>
+                <a class="nav-link" href="catalog.html">каталог</a>
+                <a class="nav-link" href="about.html">о нас</a>
+                <a class="nav-link nav-link--active" href="contacts.html" aria-current="page">контакты</a>
+                <button class="nav-link order-link" id="orderOpen" type="button">
+                    мой заказ <span class="count" id="count" aria-live="polite"></span>
+                </button>
+                <button class="login" id="loginOpen" type="button">войти</button>
+            </nav>
+        </header>
+        
+        <section class="contacts-main" aria-label="Контактная информация Bookniga">
+            <section class="contacts-info" aria-labelledby="contactsTitle">
+                <div class="contacts-info-heading">
+                    <img src="images/telefon.png" alt="" class="phone-icon">
+                    
+                    <svg viewBox="0 0 400 70" class="curved-title contacts-curved-title" aria-labelledby="contactsTitle">
+                        <title id="contactsTitle">контактная информация</title>
+                        <path id="curve" d="M 10,40 Q 50,20 100,38 T 200,38 T 300,38 T 390,38" fill="transparent" />
+                        <text>
+                            <textPath href="#curve" startOffset="50%" text-anchor="middle">контактная информация</textPath>
+                        </text>
+                    </svg>
+
+                    <img src="images/telefon.png" alt="" class="phone-icon">
+                </div>
+
+                <div class="contact-details">
+                    <p><a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                    <p><a href="mailto:bookniga@example.com">bookniga@example.com</a></p>
+                    
+                    <p><strong>Флагманский магазин:</strong><br>
+                    г. Москва, ул. Книжная, д. 15 (вход со двора)<br>
+                    ежедневно с 10:00 до 21:00</p>
+                    
+                    <p><strong>Филиал на Арбате:</strong><br>
+                    г. Москва, ул. Арбат, д. 24<br>
+                    пн-сб с 11:00 до 20:00, вс с 12:00 до 18:00</p>
+                </div>
+            </section>
+
+            <section class="contact-feedback" aria-labelledby="feedbackTitle">
+                <div class="contact-form-card">
+                    <h2 id="feedbackTitle">обратная связь</h2>
+                    <p class="feedback-subtitle">появился вопрос? напиши нам</p>
+
+                    <form id="contactForm">
+                        <label class="visually-hidden" for="contactMessage">Сообщение</label>
+                        <textarea id="contactMessage" name="message" rows="1" placeholder="сообщение" required></textarea>
+                        <button class="contact-submit" type="submit">отправить</button>
+                        <p class="contact-form-message" id="contactFormMessage" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </section>
+
+            <div class="map-wrapper">
+                <div class="map-placeholder" role="region" aria-label="Карта расположения магазина Bookniga">
+                    <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3Aee39da4e1deb527356094bc0fa3d40e27fc8e0d49fa430aa3261afbc0e45d32d&amp;source=constructor" width="100%" height="100%" frameborder="0" style="border: 0; border-radius: inherit;"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer" id="footer">
+            <a class="footer-brand" href="index.html#top" aria-label="Bookniga — на главную">
+                <img src="images/logo.png" alt="Bookniga" width="180" height="54">
+            </a>
+            <p>Контакты: bookniga@example.com · © 2026 Bookniga</p>
+        </footer>
+    </main>
+
+    <dialog class="dialog" id="loginDialog" aria-labelledby="loginTitle">
+        <button class="close" type="button" data-close aria-label="Закрыть">×</button>
+        <h2 id="loginTitle">Вход в аккаунт</h2>
+        <form id="loginForm">
+            <label class="visually-hidden" for="loginEmail">Электронная почта</label>
+            <input id="loginEmail" name="email" type="email" placeholder="Электронная почта" autocomplete="email" required>
+
+            <label class="visually-hidden" for="loginPassword">Пароль</label>
+            <input id="loginPassword" name="password" type="password" placeholder="Пароль" autocomplete="current-password" required>
+
+            <button class="dialog-action" type="submit">Войти</button>
+            <p class="form-message" id="loginMessage" role="status"></p>
+        </form>
+    </dialog>
+
+    <dialog class="dialog" id="orderDialog" aria-labelledby="orderTitle">
+        <button class="close" type="button" data-close aria-label="Закрыть">×</button>
+        <h2 id="orderTitle">Мой заказ</h2>
+        <ul class="order-items" id="orderItems">
+            <li>Корзина пока пуста</li>
+        </ul>
+        <p class="order-total" id="orderTotal">Итого: 0 ₽</p>
+        <button class="dialog-action" type="button" data-close>Закрыть</button>
+    </dialog>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -165,3 +165,19 @@ if (loginForm) {
 }
 
 updateOrder();
+
+
+const contactForm = document.getElementById('contactForm');
+
+if (contactForm) {
+    const contactFormMessage = document.getElementById('contactFormMessage');
+
+    contactForm.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        contactFormMessage.textContent =
+            'Спасибо за сообщение! Форма пока работает в демонстрационном режиме.';
+
+        contactForm.reset();
+    });
+}
