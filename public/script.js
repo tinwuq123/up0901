@@ -33,9 +33,9 @@ const safeText = value => String(value == null ? '' : value)
 const money = value => Number(value || 0).toLocaleString('ru-RU') + ' ₽';
 
 const dateText = value => {
-    if (!value) return '—';
+    if (!value) return '-';
     const date = new Date(value);
-    return Number.isNaN(date.getTime()) ? '—' : date.toLocaleDateString('ru-RU');
+    return Number.isNaN(date.getTime()) ? '-' : date.toLocaleDateString('ru-RU');
 };
 
 const defaultCatalog = [
@@ -308,7 +308,7 @@ const updateCart = () => {
 
         const name = document.createElement('span');
         name.className = 'order-item-name';
-        name.textContent = book.name + ' — ' + money(book.price);
+        name.textContent = book.name + ' - ' + money(book.price);
         item.appendChild(name);
 
         if (isOrderPage) {
@@ -659,7 +659,7 @@ const adminOrdersHTML = query => {
             return '<tr>' +
                 '<td>№' + safeText(item.id) +
                 '<small>' + safeText(dateText(item.createdAt)) + '</small></td>' +
-                '<td>' + safeText(customer.name || '—') +
+                '<td>' + safeText(customer.name || '-') +
                 '<small>' + safeText(item.email || '') + '</small></td>' +
                 '<td>' + safeText(books) + '</td>' +
                 '<td>' + safeText(money(item.total)) + '</td>' +
@@ -688,7 +688,7 @@ const adminUsersHTML = query => {
             return '<tr>' +
                 '<td>' + safeText(user.name) + '</td>' +
                 '<td>' + safeText(user.email) + '</td>' +
-                '<td>' + safeText(user.phone || '—') + '</td>' +
+                '<td>' + safeText(user.phone || '-') + '</td>' +
                 '<td>' + orderCount + '</td>' +
                 '<td>' + safeText(dateText(user.registeredAt)) + '</td>' +
                 '</tr>';
@@ -849,6 +849,57 @@ document.querySelectorAll('[data-close]').forEach(button => {
     button.addEventListener('click', () => {
         const dialog = button.closest('dialog');
         if (dialog) dialog.close();
+    });
+});
+
+const nextReviewButton = document.getElementById('nextReview');
+
+if (nextReviewButton) {
+    const reviewsPerPage = 3;
+    let reviewPage = 0;
+
+    const showReviewPage = page => {
+        const reviews = Array.from(document.querySelectorAll('#reviewList .review'));
+        if (!reviews.length) return;
+
+        const pages = Math.ceil(reviews.length / reviewsPerPage);
+        reviewPage = ((page % pages) + pages) % pages; 
+
+        const start = reviewPage * reviewsPerPage;
+
+        reviews.forEach((review, index) => {
+            review.hidden = index < start || index >= start + reviewsPerPage;
+        });
+    };
+
+    showReviewPage(0);
+
+    nextReviewButton.addEventListener('click', () => {
+        showReviewPage(reviewPage + 1);
+    });
+}
+
+const moodButtons = document.querySelectorAll('.mood-button');
+const moodResult = document.getElementById('moodResult');
+const moodLink = document.getElementById('moodLink');
+
+moodButtons.forEach(button => {
+    button.addEventListener('click', () => {
+        moodButtons.forEach(item => item.classList.remove('is-selected'));
+        button.classList.add('is-selected');
+
+        const bookName = button.dataset.book;
+        if (moodResult) {
+            moodResult.textContent = 'Мы советуем: «' + bookName + '» - отличный выбор для вашего настроения.';
+        }
+        if (moodLink) {
+            moodLink.hidden = false;
+            moodLink.href = 'catalog.html#' + (
+                bookName === 'Маленький принц' ? 'book-little-prince' :
+                bookName === 'Гарри Поттер и философский камень' ? 'book-harry-potter' :
+                'book-little-prince'
+            );
+        }
     });
 });
 
