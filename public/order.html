@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>мой заказ — Bookniga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page order-page" id="top">
+    <div class="sparkles" aria-hidden="true">
+        <span class="sparkle sparkle--1"></span>
+        <span class="sparkle sparkle--2"></span>
+        <span class="sparkle sparkle--3"></span>
+        <span class="sparkle sparkle--4"></span>
+        <span class="sparkle sparkle--5"></span>
+        <span class="sparkle sparkle--6"></span>
+        <span class="sparkle sparkle--7"></span>
+        <span class="sparkle sparkle--8"></span>
+        <span class="sparkle sparkle--9"></span>
+        <span class="sparkle sparkle--10"></span>
+        <span class="sparkle sparkle--11"></span>
+        <span class="sparkle sparkle--12"></span>
+    </div>
+    <header class="header">
+        <a class="brand" href="index.html#top">
+            <img src="images/logo.png" alt="Bookniga" width="180">
+        </a>
+        <nav class="nav">
+            <a class="nav-link" href="index.html#top">главная</a>
+            <a class="nav-link" href="catalog.html">каталог</a>
+            <a class="nav-link" href="about.html">о нас</a>
+            <a class="nav-link" href="contacts.html">контакты</a>
+            <a class="nav-link nav-link--active order-link" href="order.html">мой заказ<span class="count"></span></a>
+            <button class="login" id="loginOpen" type="button">кабинет</button>
+        </nav>
+    </header>
+
+    <section class="order-main">
+        <section class="account-info">
+            <div class="account-card">
+                <img src="images/dannie.png" alt="" class="account-bg">
+                <div class="account-details">
+                    <h1 id="accountGreeting">личная библиотека</h1>
+                    <p class="account-detail">
+                        <span>имя пользователя:</span>
+                        <strong id="userName">—</strong>
+                    </p>
+                    <p class="account-detail">
+                        <span>электронная почта:</span>
+                        <strong id="userEmail">—</strong>
+                    </p>
+                    <p class="account-detail">
+                        <span>номер телефона:</span>
+                        <strong id="userPhone">не указан</strong>
+                    </p>
+                    <p class="account-detail">
+                        <span>адрес доставки:</span>
+                        <strong id="userAddress">не указан</strong>
+                    </p>
+                    <p class="account-detail">
+                        <span>оформлено заказов:</span>
+                        <strong id="ordersMade">0</strong>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="account-history">
+            <div class="account-history-heading">
+                <div>
+                    <span>ВАШИ ПОКУПКИ</span>
+                    <h2>история заказов</h2>
+                </div>
+                <p>
+                    Здесь отображаются ваши покупки
+                    и актуальный статус каждого заказа.
+                </p>
+            </div>
+            <div class="order-history-list" id="orderHistoryList">
+                <p class="history-empty">
+                    Здесь появятся ваши оформленные покупки.
+                </p>
+            </div>
+        </section>
+
+        <section class="order-frame">
+            <div class="order-frame-photo" aria-hidden="true"></div>
+            <div class="order-layout">
+                <section class="order-books">
+                    <h2>оформление заказа</h2>
+                    <p class="order-hint">
+                        Книги, которые вы добавили в свой заказ:
+                    </p>
+                    <ul class="order-items" id="orderItems">
+                        <li>Корзина пока пуста</li>
+                    </ul>
+                </section>
+
+                <section class="order-form-section">
+                    <h3>данные для заказа</h3>
+                    <form id="checkoutForm" class="checkout-form">
+                        <label for="customerName">Ваше имя</label>
+                        <input id="customerName" type="text" placeholder="имя" autocomplete="name" required>
+                        <label for="customerPhone">Номер телефона</label>
+                        <input id="customerPhone" type="tel" placeholder="+7 (___) ___-__-__" autocomplete="tel" required>
+                        <label for="customerAddress">Адрес доставки</label>
+                        <textarea id="customerAddress" rows="2" placeholder="город, улица, дом, квартира" autocomplete="street-address" required></textarea>
+                        <div class="order-total-row">
+                            <span>итого:</span>
+                            <strong id="orderTotal">0 ₽</strong>
+                        </div>
+                        <button class="checkout-button" type="submit">
+                            оформить заказ
+                        </button>
+                        <p
+                            class="checkout-message"
+                            id="checkoutMessage"
+                            role="status"
+                            aria-live="polite"
+                        ></p>
+                    </form>
+                </section>
+            </div>
+        </section>
+    </section>
+
+    <footer class="footer" id="footer">
+        <a class="footer-brand" href="index.html#top">
+            <img src="images/logo.png" alt="Bookniga" width="180">
+        </a>
+        <p>Контакты: bookniga@example.com · © 2026 Bookniga</p>
+    </footer>
+</main>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>

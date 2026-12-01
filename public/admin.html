@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>админ-панель — Bookniga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="page admin-page" id="top">
+
+    <div class="sparkles" aria-hidden="true">
+        <span class="sparkle sparkle--1"></span>
+        <span class="sparkle sparkle--2"></span>
+        <span class="sparkle sparkle--3"></span>
+        <span class="sparkle sparkle--4"></span>
+        <span class="sparkle sparkle--5"></span>
+        <span class="sparkle sparkle--6"></span>
+        <span class="sparkle sparkle--7"></span>
+        <span class="sparkle sparkle--8"></span>
+        <span class="sparkle sparkle--9"></span>
+        <span class="sparkle sparkle--10"></span>
+        <span class="sparkle sparkle--11"></span>
+        <span class="sparkle sparkle--12"></span>
+    </div>
+
+    <header class="header">
+        <a class="brand" href="index.html#top">
+            <img src="images/logo.png" alt="Bookniga" width="180">
+        </a>
+        <nav class="nav">
+            <a class="nav-link" href="index.html#top">главная</a>
+            <a class="nav-link" href="catalog.html">каталог</a>
+            <a class="nav-link" href="about.html">о нас</a>
+            <a class="nav-link" href="contacts.html">контакты</a>
+            <a class="nav-link" href="order.html">мой заказ</a>
+            <a class="nav-link nav-link--active admin-nav-link" href="admin.html">админ-панель</a>
+            <span class="admin-user-pill">админ</span>
+        </nav>
+    </header>
+
+    <section class="admin-main">
+        <div class="admin-route">
+            <img src="images/dannie.png" alt="" aria-hidden="true">
+            <h1>управление магазином</h1>
+            <p class="admin-route-caption">
+                данные Bookniga
+            </p>
+            <label class="visually-hidden" for="adminSectionSelect">Раздел админ-панели</label>
+            <select id="adminSectionSelect" class="admin-section-select">
+                <option value="orders">заказы</option>
+                <option value="users">пользователи</option>
+                <option value="catalog">ассортимент</option>
+            </select>
+        </div>
+
+        <section class="admin-dashboard">
+            <div class="admin-welcome">
+                <div>
+                    <span>ПАНЕЛЬ УПРАВЛЕНИЯ</span>
+                    <h2>здравствуйте, администратор</h2>
+                    <p>
+                        Управляйте заказами, пользователями
+                        и ассортиментом книжного магазина.
+                    </p>
+                </div>
+                <button class="admin-logout" id="adminLogout" type="button">выйти</button>
+            </div>
+            <div class="admin-stats">
+                <article class="admin-stat-card">
+                    <span>всего заказов</span>
+                    <strong id="statOrders">0</strong>
+                    <small>оформлено покупателями</small>
+                </article>
+                <article class="admin-stat-card">
+                    <span>пользователи</span>
+                    <strong id="statUsers">0</strong>
+                    <small>зарегистрированные аккаунты</small>
+                </article>
+                <article class="admin-stat-card">
+                    <span>книги в каталоге</span>
+                    <strong id="statBooks">0</strong>
+                    <small>позиций в ассортименте</small>
+                </article>
+                <article class="admin-stat-card">
+                    <span>сумма заказов</span>
+                    <strong id="statRevenue">0 ₽</strong>
+                    <small>без отменённых заказов</small>
+                </article>
+            </div>
+
+            <div class="admin-tools">
+                <div>
+                    <h2>данные магазина</h2>
+                    <p>
+                        Выберите нужный раздел в списке выше.
+                    </p>
+                </div>
+                <label class="admin-search-label" for="adminSearch">
+                    <span>поиск по разделу</span>
+                    <input id="adminSearch" type="search" placeholder="Введите запрос...">
+                </label>
+            </div>
+
+            <div class="admin-content" id="adminContent" aria-live="polite"></div>
+        </section>
+    </section>
+
+    <footer class="footer" id="footer">
+        <a class="footer-brand" href="index.html#top">
+            <img src="images/logo.png" alt="Bookniga" width="180">
+        </a>
+        <p>Администрирование Bookniga · © 2026</p>
+    </footer>
+</main>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>

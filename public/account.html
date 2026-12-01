@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>вход и регистрация — Bookniga</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="page account-auth-page" id="top">
+
+    <div class="sparkles" aria-hidden="true">
+        <span class="sparkle sparkle--1"></span>
+        <span class="sparkle sparkle--2"></span>
+        <span class="sparkle sparkle--3"></span>
+        <span class="sparkle sparkle--4"></span>
+        <span class="sparkle sparkle--5"></span>
+        <span class="sparkle sparkle--6"></span>
+        <span class="sparkle sparkle--7"></span>
+        <span class="sparkle sparkle--8"></span>
+        <span class="sparkle sparkle--9"></span>
+        <span class="sparkle sparkle--10"></span>
+        <span class="sparkle sparkle--11"></span>
+        <span class="sparkle sparkle--12"></span>
+    </div>
+
+    <header class="header">
+        <a class="brand" href="index.html#top">
+            <img src="images/logo.png" alt="Bookniga" width="180">
+        </a>
+        <nav class="nav">
+            <a class="nav-link" href="index.html#top">главная</a>
+            <a class="nav-link" href="catalog.html">каталог</a>
+            <a class="nav-link" href="about.html">о нас</a>
+            <a class="nav-link" href="contacts.html">контакты</a>
+        </nav>
+    </header>
+
+    <section class="auth-main">
+        <div class="auth-heading">
+            <span>BOOKNIGA</span>
+            <h1>ваша личная библиотека</h1>
+            <p>
+                Войдите в аккаунт или зарегистрируйтесь,
+                чтобы оформить заказ и следить за покупками.
+            </p>
+        </div>
+        <div class="auth-panels">
+            <section class="auth-card">
+                <p class="auth-card-label">УЖЕ ЕСТЬ АККАУНТ?</p>
+                <h2>войти</h2>
+                <form id="pageLoginForm" class="auth-form">
+                    <label for="pageLoginEmail">Электронная почта</label>
+                    <input id="pageLoginEmail" type="email" placeholder="name@example.com" autocomplete="email" required>
+                    <label for="pageLoginPassword">Пароль</label>
+                    <input id="pageLoginPassword" type="password" placeholder="Введите пароль" autocomplete="current-password" required>
+                    <button class="auth-submit" type="submit">войти в аккаунт</button>
+                </form>
+            </section>
+
+            <section class="auth-card auth-card--register">
+                <p class="auth-card-label">ВПЕРВЫЕ В BOOKNIGA?</p>
+                <h2>регистрация</h2>
+                <form id="registerForm" class="auth-form">
+                    <label for="registerName">Ваше имя</label>
+                    <input id="registerName" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
+                    <label for="registerEmail">Электронная почта</label>
+                    <input id="registerEmail" type="email" placeholder="name@example.com" autocomplete="email" required>
+                    <label for="registerPassword">Пароль</label>
+                    <input id="registerPassword" type="password" placeholder="Не менее 6 символов" minlength="6" required>
+                    <label for="registerPasswordAgain">Повторите пароль</label>
+                    <input id="registerPasswordAgain" type="password" placeholder="Повторите пароль" minlength="6" required>
+                    <button class="auth-submit" type="submit">создать аккаунт</button>
+                </form>
+            </section>
+        </div>
+        <p class="auth-message" id="authMessage"></p>
+        <div class="auth-current-user" id="authCurrentUser" hidden></div>
+    </section>
+
+    <footer class="footer" id="footer">
+        <a class="footer-brand" href="index.html#top">
+            <img src="images/logo.png" alt="Bookniga" width="180">
+        </a>
+        <p>Контакты: bookniga@example.com · © 2026 Bookniga</p>
+    </footer>
+</main>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
